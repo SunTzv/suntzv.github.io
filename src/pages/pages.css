@@ -109,8 +109,8 @@
   border: 1px solid rgba(204, 251, 241, 0.16);
   border-radius: 10px;
   background: rgba(5, 12, 13, 0.44);
-  backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
   color: #e8fffb;
   font-family: var(--font-mono);
   font-size: 0.7rem;
@@ -187,8 +187,8 @@
   justify-content: center;
   padding: 1.5rem;
   background: radial-gradient(circle at 50% 45%, rgba(4, 22, 23, 0.56), rgba(2, 8, 9, 0.8));
-  backdrop-filter: blur(10px) saturate(110%);
   -webkit-backdrop-filter: blur(10px) saturate(110%);
+  backdrop-filter: blur(10px) saturate(110%);
   animation: modal-fade 180ms ease-out;
 }
 
