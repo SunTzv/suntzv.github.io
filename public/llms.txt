@@ -1,0 +1,15 @@
+# Rishabh Pandey (SunTzv)
+
+> Portfolio and projects by Rishabh Pandey (SunTzv).
+
+- Website: https://rishabhpandey.is-a.dev/
+- GitHub: https://github.com/SunTzv
+
+## Selected Projects
+
+- [PDFilter](https://rishabhpandey.is-a.dev/PDFilter/): Apply filters to a PDF without uploading it anywhere. ([Source](https://github.com/SunTzv/PDFilter))
+- [Pratibimb](https://github.com/SunTzv/pratibimb): Chromium extension that syncs your desktop wallpaper to your browser's new tab page.
+- [adbduct](https://github.com/SunTzv/adbduct): A terminal-first way to control a phone over ADB.
+- [punlock](https://github.com/SunTzv/punlock): Press the power button. The phone unlocks.
+- [audioshare-more](https://github.com/SunTzv/audioshare-more): Plug in the phone, run one command, get audio.
+- [son-zoo](https://github.com/SunTzv/son-zoo): Tried to copy neal.fun. Got pretty close.
